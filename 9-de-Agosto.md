@@ -15,15 +15,6 @@ Es una vista estática debido a que no se puede ver cómo se comporta el program
 Permite capturar la estructura de los objetos con estructuras y métodos.
 ### NOTA: el diagrama de dominio solo se utiliza para entender el problema y solo se ponen objetos que sean parte del problema y no de la solución.
 
-##Representación de una clase 
- ________________
-|Persona         |------------Nombre de la clase
-|________________|
-|int edad        |\
-|String nombre   |  ---------- Atributos
-|________________|/
-|comer()         |
-|caminar()       |
-|________________|
+# Representación de una clase en UML
 
-
+![](https://images.app.goo.gl/FqGHPsrMZFWfDJDX7)
