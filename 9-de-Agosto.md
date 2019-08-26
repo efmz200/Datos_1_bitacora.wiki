@@ -19,3 +19,17 @@ Permite capturar la estructura de los objetos con estructuras y métodos.
 [Representacion](https://images.app.goo.gl/FqGHPsrMZFWfDJDX7)
 ## Lineas de diagramas UML
 [Relaciones](https://images.app.goo.gl/PZE2P7nmBRgaeoNP9)
+# Relaciones de Asociación 
+Cuando es consigo misma es una asociación reflexiva y cuando es con otra clase la relación es binaria
+En una relación se debe de usar la multiplicidad, se le debe poner un nombre a la relación que debe ser un verbo que describa la relación
+## Agregación y Composición 
+Ambos tienen un contenedor y un contenido. 
+
+La [Relación de Agregación](https://images.app.goo.gl/BywXGtdTnoZh7AVPA) es una relación débil donde si el contenedor deja de existir los contenidos siguen con su vida. 
+
+La [Relación de Composición](https://images.app.goo.gl/WYJtj58bKaedxHz48)  es una relación fuerte en la cual si el contenedor deja de existir el contenido también lo hace. 
+## Relación de Generalización 
+La [Relación de Generalización](https://images.app.goo.gl/MmcYwSo3JbEuoy5E7) se utiliza para representar la herencia.
+
+## Relación de Realización
+La [Relación de Realización](https://images.app.goo.gl/Z8rm1ccPVMFgSBtz5) es la que se usa para representar una sobre escritura
