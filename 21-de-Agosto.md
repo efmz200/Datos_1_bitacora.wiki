@@ -26,3 +26,16 @@ En caso de que el observado avise que este solo notifica de que algo sucedió pe
 * El observer desacopla el observado de los observadores 
 * Permiten una comunicación masiva 
 * Si el observado no envía un aviso los observadores no se enteran de que hubo un cambio.
+
+# Patrones de Arquitectura 
+Una arquitectura es una tecnología que se usa para dar solución a un problema.
+#### NOTA: primero se define la arquitectura y despues el diseño.
+
+## MVC (Model View Controller)
+Un [MVC](https://images.app.goo.gl/NL9y2xbyxXDBK6vY6) consta de tres partes
+## Controlador
+Es el que recibe solicitudes de los usuario a través de las vistas, para luego gestionarlas y decidir que hacer con cada una de ellas.
+## Modelo
+Es donde se almacenan los datos (Base de Datos)
+## Vistas
+Es la interfaz gráfica con la que interacciona el usuario.
