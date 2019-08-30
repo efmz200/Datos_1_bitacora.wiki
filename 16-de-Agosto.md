@@ -13,7 +13,7 @@ En los objetos modifican los objetos ya creados en tiempo real.
 ### Propósito
 Se clasifica según  que intenta hacer el patrón.
 
-Este se subdivide en tres **Creacional **(Sirve para crear objetos). **Estructural **(estructuras para la creación de clases y objetos) **Comportamiento** (comunicación entre objetos)
+Este se subdivide en tres **Creacional** (Sirve para crear objetos). **Estructural** (estructuras para la creación de clases y objetos) **Comportamiento** (comunicación entre objetos)
 ##### Creacional 
 * Abstrae el proceso de instanciación haciendo un sistema donde el sistema de creación del objeto sea independiente a los procesos del mismo.
 * Encapsula el conocimiento de las clases concretas y esconde detalles de cómo se crean.
