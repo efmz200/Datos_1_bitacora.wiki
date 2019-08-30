@@ -2,7 +2,7 @@
 ## Que es un buen diseño?
 ### Un buen diseño debe de ser eficaz (que resuelva el problema) y eficiente (que realice el trabajo pero de la mejor manera).
 
-## NOTA: no se debe empezar el proyecto hasta tener 
+**NOTA: no se debe empezar el proyecto hasta tener el presupuesto**
 
 # Fases del diseño de software
 ## 1. Modelado Conceptual
