@@ -17,3 +17,8 @@ La lista enlazada es una estructura de dato dinámica, ya que la cantidad de nod
 * Si algún nodo no está referenciado será eliminado por el recolector de basura de Java 
 
 ![](https://i.imgur.com/9WjD6L0.jpg)
+
+## Clase linked list
+## Nodos
+
+## Inserción de elemento 
