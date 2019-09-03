@@ -15,6 +15,8 @@ Es un arreglo de arreglos o un arreglo bidimesional
 Es una estructura de datos donde cada elemento es un nodo, el cual es un objeto separa y no necesariamente esta secuencialmente en memoria. Esto es posible ya que cada nodo posee la información del dato que le sigue con su respectiva dirección, cuando un nodo apunta a null s significa que es el último.
 La lista enlazada es una estructura de dato dinámica, ya que la cantidad de nodos no es fija, o sea que esta puede crecer o decrecer.
 * Si algún nodo no está referenciado será eliminado por el recolector de basura de Java 
+* Hay mas de una manera de implementar listas enlazadas 
+* El índice de la lista pues empezar en 0 o en 1 
 
 ![](https://i.imgur.com/9WjD6L0.jpg)
 
@@ -22,3 +24,13 @@ La lista enlazada es una estructura de dato dinámica, ya que la cantidad de nod
 ## Nodos
 
 ## Inserción de elemento 
+Se crea un nodo temporal que se apunta al nodo de la posición siguiente que se desea agregar y el nodo que referenciaba a este se apunta al temporal 
+![](https://i.imgur.com/2HMfJlv.jpg)
+
+# Inserción al inicio
+Se crea un nodo auxiliar que apunta a la cabeza de la lista y luego se apunta la cabeza al auxiliar 
+![](https://i.imgur.com/5TuPbYG.jpg)
+
+## Eliminar un elemento 
+Para eliminar un elemento se debe apuntar el nodo anterior del nodo a eliminar al siguiente del mismo.
+![](https://i.imgur.com/5xs82cS.jpg)
