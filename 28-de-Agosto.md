@@ -16,4 +16,4 @@ Es una estructura de datos donde cada elemento es un nodo, el cual es un objeto 
 La lista enlazada es una estructura de dato dinámica, ya que la cantidad de nodos no es fija, o sea que esta puede crecer o decrecer.
 * Si algún nodo no está referenciado será eliminado por el recolector de basura de Java 
 
-![](0448FEF0-1C84-4FCE-8A8F-4DA419D01AAE.jpeg)
+![](https://i.imgur.com/9WjD6L0.jpg)
