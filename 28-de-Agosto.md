@@ -11,7 +11,7 @@ La primera posición de un arreglo se marca con un 0 y la última es el largo -1
 Es un arreglo de arreglos o un arreglo bidimesional 
 *int [][] matriz= new int[filas][columnas]
 
-#Linked List (Listas Enlazadas)
+# Linked List (Listas Enlazadas)
 Es una estructura de datos donde cada elemento es un nodo, el cual es un objeto separa y no necesariamente esta secuencialmente en memoria. Esto es posible ya que cada nodo posee la información del dato que le sigue con su respectiva dirección, cuando un nodo apunta a null s significa que es el último.
 La lista enlazada es una estructura de dato dinámica, ya que la cantidad de nodos no es fija, o sea que esta puede crecer o decrecer.
 * Si algún nodo no está referenciado será eliminado por el recolector de basura de Java 
