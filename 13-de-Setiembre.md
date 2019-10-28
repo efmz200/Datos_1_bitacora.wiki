@@ -24,7 +24,15 @@ Este determina el tiempo que tarda el algoritmo en ejecutarse basándose en los 
 El **T** es una constante de tiempo que dura el CPU en realizar una operación fundamental. La cantidad de T que se realizan en el programa es la manera en que se evalúa la cantidad de instrucciones que se realizan.
 #### Instrucciones Elementales
 * Lógicas (sumas,restas)
-* Aritmeticas (==, +!)
+* Aritméticas (==, +!)
 * Jumps (returns)
 * Asignaciones o accesos ( Arreglo [3], a = 8 )
-* Corrida de bits 
+* Corrida de bits
+ 
+# Algoritmos de Ordenamiento (O n^2)
+El objetivo de ordenar es poder facilitar la búsqueda 
+El criterio para escoger el algoritmo de ordenamiento apropiado es la cantidad de datos a ordenar 
+## Selection Sort
+Se busca el valor más pequeño de la lista (o el  mayor según como se requiera) y se inserta una nueva lista, este proceso se repite hasta ordenar todos los datos)
+Es ineficiente porque crea una lista nueva, una alternativa es realizar swaps para disminuir el espacio en memoria 
+Entre más comparaciones se hacen más eficiente es.
