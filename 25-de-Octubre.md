@@ -48,4 +48,8 @@ Usa un queue que contiene los vértices visitados
 * Trabaja mediante LIFO
 ![](https://github.com/efmz200/Datos_1_bitacora/blob/master/depth.png)
 
-
+# La ruta más corta 
+## Dijkstra 
+* Trabaja desde un nodo específico
+* Da la ruta con el menor peso
+* Este es un algoritmo voraz que toma la mejor decisión según la información que tenga a disposición
